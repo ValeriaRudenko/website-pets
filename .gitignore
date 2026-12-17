@@ -1,3 +1,10 @@
 
 *.node
 *.dll
+
+node_modules/
+.env
+.DS_Store
+.bash_history
+.gitconfig
+.idea/
